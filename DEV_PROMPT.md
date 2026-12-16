@@ -34,6 +34,6 @@ gh workflow run deploy-test.yml
 
 ## Tagging
 
-- `sha-{SHORT_SHA}` — test
-- `prod-{SHA}` — prod (immutable)
+- `sha-{SHORT_SHA}` — every build (8-char SHA), test and prod
+- `latest` — also pushed by deploy-prod
 - `YYYYMMDD_{{PROJECT_NAME}}_Release` — release tag
